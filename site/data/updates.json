@@ -1,10 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-18T01:16:07Z",
-  "lastSuccessAt": "2026-12-18T01:16:07Z",
+  "lastAttemptAt": "2026-12-19T01:02:59Z",
+  "lastSuccessAt": "2026-12-19T01:02:59Z",
   "companies": {
     "tel": {
       "news": [
+        {
+          "id": "7dba4c89015650b9282a",
+          "title": "東京エレクトロン、半導体製造装置市場は2035年に5000億ドル規模と予測 - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTRNS0duTjRrSlNncEdJVzFaVDFBTlBKWlVqZ09DLVlCajUyQ2gzaW5TczVqSXlhNmllTWNKdVh4dkZaaDFpSlczX2dJTEZjZ3dSNTBQcUlIWHFxdUJFR1IzQjkwRkJMTlNyRFQ1bEUzUi1kbmpFVlZkQk1zTFdQS0hQMG5qN2JKZVJCb0MxVzBQcDAzSVM5ZUhXUFk0ZnBqVzdodEtuR2ZoaUk?oc=5",
+          "publishedAt": "2026-12-17T22:28:43Z",
+          "publisher": "Traders Union",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
         {
           "id": "1095f436161b2942c633",
           "title": "東京エレクトロン河合CEO、半導体製造装置市場は5000億ドル規模へ - Dosya Haber",
@@ -12,7 +22,7 @@
           "publishedAt": "2026-12-17T21:18:00Z",
           "publisher": "Dosya Haber",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -22,7 +32,17 @@
           "publishedAt": "2026-12-17T20:30:00Z",
           "publisher": "ITmedia",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "423ffe5154a5ad62fada",
+          "title": "東京エレクトロン河合社長が語る「戦略の2本柱」 半導体の製造装置市場は「5000億ドル規模」へ成長見込む - ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Bc3lWSTVBdUZfeU4wS3Vibkg1dVNXQWlJcEJQZzB0T2hHMl8xQk9qY3VvQ0ZrUEFkTkJZejA3dmtZM09jWUZVY3diS1pUWGpHd0dReVBrUmZTMzhaY0FDdi1yWE5iWHBQTVdWeXNn?oc=5",
+          "publishedAt": "2026-12-17T20:30:00Z",
+          "publisher": "ITmedia",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -32,7 +52,7 @@
           "publishedAt": "2026-12-17T19:05:00Z",
           "publisher": "ダイヤモンド・オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -42,7 +62,7 @@
           "publishedAt": "2026-12-16T05:51:00Z",
           "publisher": "Moomoo",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -52,7 +72,7 @@
           "publishedAt": "2026-12-14T09:02:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -62,7 +82,7 @@
           "publishedAt": "2026-12-14T09:00:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -92,7 +112,7 @@
           "publishedAt": "2026-12-09T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -104,26 +124,6 @@
           "kind": "news",
           "retrievedAt": "2026-12-13T09:28:32Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "3a231546c51d5d66ef40",
-          "title": "半導体の付加価値を生む「設計力」 AI時代に変わるデザインハウスの役割 | サイエンス リポート | TELESCOPE magazine - 東京エレクトロン株式会社",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UcVoxUExRVzBGWTBTQ1c3WGg5VzlKbjdJajNpeWRwX29sem1pdGJQQ2I2aHdQLUZaSG5NV3JldGdJTnI0a2Y3UjVWZUdXa3M2T1VCcmNtZGMwdXV2X2ZiWk9wak9jUQ?oc=5",
-          "publishedAt": "2026-12-09T00:21:42Z",
-          "publisher": "東京エレクトロン株式会社",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "7ff8c6b3d0edbc44f159",
-          "title": "東京エレクトロン、先端半導体向け接合装置の成長機会を指摘 - とれまがニュース",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95UzdVTkNwbHlIc1R3ZGJwUlZXZzlQSFhDa1RMSzRkUlppYy1mTXpHNHFVYkRodXJfdjMwSkJZZGsycGNvMWxDMEZXMzF6d01MR19VSU9ob2hUWkFWdVpmZVJ3bU12UQ?oc=5",
-          "publishedAt": "2026-12-09T00:13:26Z",
-          "publisher": "とれまがニュース",
-          "kind": "news",
-          "retrievedAt": "2026-12-14T09:52:44Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
       "ir": [
@@ -134,7 +134,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -151,22 +151,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 31,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 34,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%B3%22+OR+%22Tokyo+Electron%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "sourceUrl": "https://www.tel.com/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/tokyo-electron/marketcap/",
         "error": "ValueError"
       }
@@ -174,13 +174,23 @@
     "asml": {
       "news": [
         {
+          "id": "96aa387b26e39fb07393",
+          "title": "米中半導体「融和」の裏で進む中国343台の浸没式露光機、ASML「NXT:1980i」封鎖論が浮上 - BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iM1FDY3NyMjJITkJMeE1KSXNZeW9xbE80Wk5jYU5OUkJUVjkyUDdsTWU4R096d1dmN2hpcWlpUF9mWGJfdjRtZjA1VHVDZ3hFbFlBbTA4UXBHV3E1ZzYxSXEyekE0TWktbHJwVnpscjhLSl9E?oc=5",
+          "publishedAt": "2026-12-17T22:35:00Z",
+          "publisher": "BigGo ファイナンス",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "979dfa4eb06d85616cfd",
           "title": "Book Review：半導体業界の真の勝利者「ASML」による市場制覇の経緯を詳述 評者・近藤伸二 - 週刊エコノミスト Online",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95cDV5a29fSVh1eGQ1QWZnOWRseUp1eUVxZGh0MGIteHFMR1BmdkRYanhQZzZMcE9LM1k3ektDZXJkNzM2V1lUOVpQX0g0SDUwT0VDZ0NBZHVOVmQ4eEJfMW9vQmo5Sjg5ZjQyVmlwT3hEQ2h1UF8tRTdUdmdTRHM?oc=5",
           "publishedAt": "2026-12-17T16:22:47Z",
           "publisher": "週刊エコノミスト Online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -190,7 +200,7 @@
           "publishedAt": "2026-12-15T22:06:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -200,7 +210,7 @@
           "publishedAt": "2026-12-09T13:01:11Z",
           "publisher": "Bloomberg",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -230,7 +240,7 @@
           "publishedAt": "2026-12-02T08:00:00Z",
           "publisher": "EDA EXPRESS",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -260,7 +270,7 @@
           "publishedAt": "2026-11-25T21:09:51Z",
           "publisher": "TIKR.com",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -282,38 +292,29 @@
           "kind": "news",
           "retrievedAt": "2026-12-01T10:26:40Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "8fc3be414ae3b1ccb0be",
-          "title": "ASML、キヤノン、ニコンの半導体露光機事業決算まとめ トレンドは高NA機、日本勢も堅調 | TECH+（テックプラス） - マイナビニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83LXNCMjdhM201N2RQSGYzMm1Zb3RteWIySkN0bjg0eU1ZZnVaa1RBZFFLMEs4cmNQNGY5UHluVnh2WUNqc1pzSmM5VFZRZW5OUm9ubHpTalNLU2d2WnpGdWh1Q0FucVNX?oc=5",
-          "publishedAt": "2026-11-25T08:00:00Z",
-          "publisher": "マイナビニュース",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
       "ir": [],
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 14,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 15,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22ASML%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
-          "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
+          "state": "error",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
           "lastSuccessAt": "2026-12-18T01:16:07Z",
           "matchedCount": 0,
-          "sourceUrl": "https://www.asml.com/en/investors"
+          "sourceUrl": "https://www.asml.com/en/investors",
+          "error": "HTTP 403"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/asml/marketcap/",
         "error": "ValueError"
       }
@@ -327,7 +328,7 @@
           "publishedAt": "2026-12-10T20:37:36Z",
           "publisher": "TIKR.com",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -445,8 +446,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Applied+Materials%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -456,7 +457,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/applied-materials/marketcap/",
         "error": "ValueError"
       }
@@ -470,7 +471,7 @@
           "publishedAt": "2026-12-10T20:37:36Z",
           "publisher": "TIKR.com",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -480,7 +481,7 @@
           "publishedAt": "2026-12-05T19:40:22Z",
           "publisher": "TIKR.com",
           "kind": "news",
-          "retrievedAt": "2026-12-10T10:12:11Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -510,7 +511,7 @@
           "publishedAt": "2026-12-03T21:03:40Z",
           "publisher": "TIKR.com",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -570,7 +571,7 @@
           "publishedAt": "2026-10-08T07:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -588,9 +589,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 3,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 4,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Lam+Research%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -599,7 +600,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/lam-research/marketcap/",
         "error": "ValueError"
       }
@@ -613,7 +614,7 @@
           "publishedAt": "2026-12-12T06:12:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -623,7 +624,7 @@
           "publishedAt": "2026-12-12T05:02:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -633,7 +634,7 @@
           "publishedAt": "2026-12-09T08:00:00Z",
           "publisher": "OPTRONICS ONLINE",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -643,7 +644,7 @@
           "publishedAt": "2026-12-08T01:38:30Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -703,7 +704,7 @@
           "publishedAt": "2026-12-08T00:30:03Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -713,7 +714,7 @@
           "publishedAt": "2026-12-08T00:30:03Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-15T15:56:34Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -735,7 +736,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -752,22 +753,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 22,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 23,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%8B%E3%82%B3%E3%83%B3%22+OR+%22Nikon%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "sourceUrl": "https://www.nikon.com/company/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/nikon/marketcap/",
         "error": "ValueError"
       }
@@ -781,7 +782,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -791,7 +792,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -799,8 +800,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22KOKUSAI+ELECTRIC%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -810,7 +811,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/kokusai-electric/marketcap/",
         "error": "HTTP 404"
       }
@@ -821,8 +822,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22ASM+International%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -832,7 +833,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/asm-international/marketcap/",
         "error": "ValueError"
       }
@@ -854,8 +855,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22KLA%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -865,7 +866,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/kla/marketcap/",
         "error": "ValueError"
       }
@@ -879,7 +880,7 @@
           "publishedAt": "2026-12-12T06:12:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -889,7 +890,7 @@
           "publishedAt": "2026-12-12T05:02:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -899,7 +900,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -909,7 +910,7 @@
           "publishedAt": "2026-12-04T05:48:05Z",
           "publisher": "LOGISTICS TODAY",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -959,7 +960,7 @@
           "publishedAt": "2026-10-26T07:00:00Z",
           "publisher": "日刊工業新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -969,7 +970,7 @@
           "publishedAt": "2026-10-10T07:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -997,8 +998,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 7,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E7%AB%8B%E3%83%8F%E3%82%A4%E3%83%86%E3%82%AF%22+OR+%22Hitachi+High-Tech%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1029,7 +1030,7 @@
           "publishedAt": "2026-11-30T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1039,7 +1040,7 @@
           "publishedAt": "2026-11-02T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1049,7 +1050,7 @@
           "publishedAt": "2026-11-02T08:00:00Z",
           "publisher": "LOGISTICS TODAY",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1069,7 +1070,7 @@
           "publishedAt": "2026-09-24T07:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -1077,22 +1078,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 4,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22SCREEN%22+OR+%22SCREEN+Holdings%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.screen.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/screen-holdings/marketcap/",
         "error": "ValueError"
       }
@@ -1106,7 +1107,7 @@
           "publishedAt": "2026-12-10T00:15:32Z",
           "publisher": "https://kabu-ir.com/",
           "kind": "news",
-          "retrievedAt": "2026-12-15T15:56:34Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1146,7 +1147,7 @@
           "publishedAt": "2026-11-05T08:00:00Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1224,9 +1225,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 1,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%9D%B1%E4%BA%AC%E7%B2%BE%E5%AF%86%22+OR+%22ACCRETECH%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -1235,7 +1236,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/tokyo-seimitsu/marketcap/",
         "error": "ValueError"
       }
@@ -1317,8 +1318,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Besi%22+OR+%22BE+Semiconductor+Industries%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1328,7 +1329,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/besi/marketcap/",
         "error": "HTTP 404"
       }
@@ -1370,8 +1371,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22ASMPT%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1381,7 +1382,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/asmpt/marketcap/",
         "error": "HTTP 404"
       }
@@ -1405,7 +1406,7 @@
           "publishedAt": "2026-10-07T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -1413,8 +1414,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22TOWA%22+OR+%22TOWA+Corporation%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1424,7 +1425,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/towa/marketcap/",
         "error": "HTTP 404"
       }
@@ -1432,13 +1433,33 @@
     "advantest": {
       "news": [
         {
+          "id": "e6dcd0be560b899d9d48",
+          "title": "アドバンテスト（6857）企業史と半導体テスト装置｜聞き流し・睡眠学習【日経225】 - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CUWZBdHhOb003TDBaa3kzMmtEeDROME42TjJsRUhoR1RsZ1h4QWNmN3pjWEVGTHExdks4?oc=5",
+          "publishedAt": "2026-12-18T11:21:53Z",
+          "publisher": "Howl.link",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "8d7b60cb00ffe1b1529b",
+          "title": "アドバンテスト+4.95％高、レーザーテック+2.24％高など「半導体・AI関連株7選」18日の終値・騰落まとめ（12月18日） - LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nVDRVbXM0dkQ0M25PS1BTcmRVbjNMejJXLXJQeENkeTZWNWJUSkYyNHFCTmRnMTNRQ2J0c0xPVG9yTW4ta196RXM0ZnM?oc=5",
+          "publishedAt": "2026-12-18T09:00:00Z",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "21b62d6c12ef042ca789",
           "title": "【半導体の第一人者が独自解説】東京エレクトロンの社長を直撃！ラピダス、富士フイルム、アドバンテスト…AI特需はいつまで続く？大山聡氏が2027年を大胆予測【セミコン・ジャパン26動画レポート】 - ダイヤモンド・オンライン",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBidUEtQXZPZTdTekpMTl9fTEpEc29NT1FSY3dveWhaeWpoWTFNWm9GU1dvNlJWZ3ZIOWhybEpMNjU4eWRmQzIxMlJueVE?oc=5",
           "publishedAt": "2026-12-17T19:05:00Z",
           "publisher": "ダイヤモンド・オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1448,7 +1469,7 @@
           "publishedAt": "2026-12-16T22:16:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1458,7 +1479,7 @@
           "publishedAt": "2026-12-16T22:16:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1468,7 +1489,7 @@
           "publishedAt": "2026-12-16T22:08:21Z",
           "publisher": "Howl.Link",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1478,7 +1499,7 @@
           "publishedAt": "2026-12-16T22:02:00Z",
           "publisher": "マネーポストWEB",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1488,7 +1509,7 @@
           "publishedAt": "2026-12-15T08:00:00Z",
           "publisher": "LIMO | くらしとお金の経済メディア",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1498,7 +1519,7 @@
           "publishedAt": "2026-12-14T09:00:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1518,7 +1539,7 @@
           "publishedAt": "2026-12-14T03:12:08Z",
           "publisher": "Howl.Link",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1528,27 +1549,7 @@
           "publishedAt": "2026-12-14T01:08:22Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "523856c9fbe60c6cc5e1",
-          "title": "アドバンテスト－反発 米ハイテク株高を好感 AI・半導体の一角が高い(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2xoQndqb2lwOTl6eXVtNkFpbEk5RnNSWTlhTWxER2t2Tkd2TmZpeW52UnQ1X0Z6aWZaYkNQOXBaUFRjRlM2R3lxR2RBSk94S1JZOGJod3hQdXRKVzNVelhJdWh4NDZWcU93eTN0U1NkNFpZN0dJX0hueHN1ZlJ0TlVXcVRkcTA?oc=5",
-          "publishedAt": "2026-12-14T00:02:04Z",
-          "publisher": "Yahoo!ファイナンス",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "c555c320a9480249d772",
-          "title": "アドバンテスト－反発 米ハイテク株高を好感 AI・半導体の一角が高い - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUG9GU3hhajM0b3UxWmxOUFkwY1ZQUGlDRFVPTHdpOVV0eVlKWGpUSV9hSzVwT25YVW5FbVJLYXVmdU5ZRnRSN3M0NWJkZ1FleGRhZjRoTUVZbmwwQ2JsaEl5X1FQTHZ1VVJXT0Yxdw?oc=5",
-          "publishedAt": "2026-12-14T00:01:16Z",
-          "publisher": "TradingView",
-          "kind": "news",
-          "retrievedAt": "2026-12-14T09:52:44Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -1556,9 +1557,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 70,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 72,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%22+OR+%22Advantest%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -1567,7 +1568,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/advantest/marketcap/",
         "error": "ValueError"
       }
@@ -1629,8 +1630,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Teradyne%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1640,7 +1641,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/teradyne/marketcap/",
         "error": "ValueError"
       }
@@ -1651,8 +1652,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22PVA+TePla%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1662,7 +1663,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/pva-tepla/marketcap/",
         "error": "HTTP 404"
       }
@@ -1673,8 +1674,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Edwards%22+OR+%22Edwards+Vacuum%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1692,10 +1693,10 @@
           "id": "e8c8fb82628fda9d93fe",
           "title": "荏原製作所、タタと協業 インドの半導体産業構築へ (EE Times Japan) - Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzdoMUZQQlBCRENIZXlqTm5SZXhIanVaN0h2QlZNOERodEktZkdLSC1jaFdxa18xOFphY0puMVdscEZIWFRGMFg0Sl9UYzJsUW9UYUs2bUhGUDVvRmQweDBHWm15V1RQclk0MUMtN0xDZ0tVSkEtc20wZFU3WVcxRjBCMFVyclRuN2xnS0VR?oc=5",
-          "publishedAt": "2026-12-15T04:52:18Z",
+          "publishedAt": "2026-12-15T04:30:16Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1715,7 +1716,7 @@
           "publishedAt": "2026-12-15T00:30:00Z",
           "publisher": "EE Times Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1725,7 +1726,7 @@
           "publishedAt": "2026-12-10T22:44:30Z",
           "publisher": "電波新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-13T09:28:32Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1765,7 +1766,7 @@
           "publishedAt": "2026-12-10T13:55:07Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1785,7 +1786,7 @@
           "publishedAt": "2026-12-10T13:44:00Z",
           "publisher": "ビジネス+IT",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1805,7 +1806,7 @@
           "publishedAt": "2026-11-20T08:00:00Z",
           "publisher": "電波新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -1813,9 +1814,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 8,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 9,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E8%8D%8F%E5%8E%9F%E8%A3%BD%E4%BD%9C%E6%89%80%22+OR+%22Ebara%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -1824,7 +1825,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/ebara/marketcap/",
         "error": "HTTP 404"
       }
@@ -1835,8 +1836,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22MKS+Instruments%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1846,7 +1847,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/mks-instruments/marketcap/",
         "error": "ValueError"
       }
@@ -1856,12 +1857,11 @@
       "ir": [],
       "sources": {
         "news": {
-          "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-17T02:04:43Z",
+          "state": "ok",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22VAT+Group%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja",
-          "error": "HTTP 429"
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22VAT+Group%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "unconfigured"
@@ -1869,7 +1869,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/vat-group/marketcap/",
         "error": "ValueError"
       }
@@ -1880,8 +1880,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22ZEISS%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -1902,7 +1902,7 @@
           "publishedAt": "2026-12-15T08:00:00Z",
           "publisher": "オートメーション新聞WEB",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1912,7 +1912,7 @@
           "publishedAt": "2026-12-14T08:00:00Z",
           "publisher": "電波新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1932,7 +1932,7 @@
           "publishedAt": "2026-12-01T02:04:17Z",
           "publisher": "ニュースメディアVOIX",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1962,7 +1962,7 @@
           "publishedAt": "2026-11-15T08:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1972,7 +1972,7 @@
           "publishedAt": "2026-11-14T08:00:00Z",
           "publisher": "京都新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1982,7 +1982,7 @@
           "publishedAt": "2026-11-13T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -1992,7 +1992,7 @@
           "publishedAt": "2026-10-12T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2010,8 +2010,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 7,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%A0%80%E5%A0%B4%E8%A3%BD%E4%BD%9C%E6%89%80%22+OR+%22HORIBA%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -2021,7 +2021,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/horiba/marketcap/",
         "error": "ValueError"
       }
@@ -2035,7 +2035,7 @@
           "publishedAt": "2026-12-06T19:58:16Z",
           "publisher": "電波新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-13T09:28:32Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2062,12 +2062,11 @@
       "ir": [],
       "sources": {
         "news": {
-          "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-17T02:04:43Z",
-          "matchedCount": 0,
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22THK%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja",
-          "error": "HTTP 429"
+          "state": "ok",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 1,
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22THK%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "unconfigured"
@@ -2075,7 +2074,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/thk/marketcap/",
         "error": "HTTP 404"
       }
@@ -2109,7 +2108,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2129,7 +2128,17 @@
           "publishedAt": "2026-12-02T08:00:00Z",
           "publisher": "LOGISTICS TODAY",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "5edbe20d1f86310bb249",
+          "title": "NGK、半導体装置品7割増 内外に2065億円投資 - 日刊工業新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ubW52UVB0b21HTk0xS3ZzMVE0SjN1S05NWDlfeXRxRW9mYkxvUjJhczY0VGdya1hHUlpFT21odlMtdV9QbHFHRFc4R2hhM2FlNmNRdE9KWG0?oc=5",
+          "publishedAt": "2026-12-02T08:00:00Z",
+          "publisher": "日刊工業新聞",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2139,27 +2148,7 @@
           "publishedAt": "2026-12-02T06:56:35Z",
           "publisher": "TBS NEWS DIG",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "5edbe20d1f86310bb249",
-          "title": "NGK、半導体装置品7割増 内外に2065億円投資 - 日刊工業新聞",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ubW52UVB0b21HTk0xS3ZzMVE0SjN1S05NWDlfeXRxRW9mYkxvUjJhczY0VGdya1hHUlpFT21odlMtdV9QbHFHRFc4R2hhM2FlNmNRdE9KWG0?oc=5",
-          "publishedAt": "2026-12-01T20:00:00Z",
-          "publisher": "日刊工業新聞",
-          "kind": "news",
-          "retrievedAt": "2026-12-02T17:17:11Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "0209199b0a872a842553",
-          "title": "半導体製造装置向けで約1400億円の新規投資発表 NGK、愛知、石川などに：ニュース - 中日BIZナビ",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUXNIYS1obFFhMWVZMWt6cFF5QUZSb1pYWmpoaXY0U3ZUazFuS0IybnZmdmNCbmJ1SGNXRk9MNDBsQ3lZMHB2TzF0SjNfSmpBRWpmUmNXY2hnRXU3aXFN?oc=5",
-          "publishedAt": "2026-12-01T11:12:00Z",
-          "publisher": "中日BIZナビ",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2193,13 +2182,23 @@
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
+          "id": "0209199b0a872a842553",
+          "title": "半導体製造装置向けで約1400億円の新規投資発表 NGK、愛知、石川などに：ニュース - 中日BIZナビ",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUXNIYS1obFFhMWVZMWt6cFF5QUZSb1pYWmpoaXY0U3ZUazFuS0IybnZmdmNCbmJ1SGNXRk9MNDBsQ3lZMHB2TzF0SjNfSmpBRWpmUmNXY2hnRXU3aXFN?oc=5",
+          "publishedAt": "2026-12-01T08:00:00Z",
+          "publisher": "中日BIZナビ",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "42a7948d0aa36f759ce3",
           "title": "半導体関連部門に過去最大約2000億円投資 名古屋のセラミックス大手 NGK 石川に新工場建設 - TBS NEWS DIG",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wcUwyRUpLOU12dGZkYUx6Q29heDhCQldyTUFYMVhmVHlmdnladk9TajlTbXo5VmhzYXlWSXNtR0d4MTA3T3lLdktsUk5iMWpfdmtvTV82ekxzUQ?oc=5",
           "publishedAt": "2026-12-01T08:00:00Z",
           "publisher": "TBS NEWS DIG",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -2207,8 +2206,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 16,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E3%82%AC%E3%82%A4%E3%82%B7%22+OR+%22NGK+Insulators%22+OR+%22NGK%22+OR+%22%E6%97%A5%E6%9C%AC%E7%A2%8D%E5%AD%90%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -2218,7 +2217,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/ngk-insulators/marketcap/",
         "error": "ValueError"
       }
@@ -2242,7 +2241,7 @@
           "publishedAt": "2026-10-28T07:00:00Z",
           "publisher": "河北新報オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2280,8 +2279,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9%22+OR+%22Micronics+Japan%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -2291,7 +2290,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/micronics-japan/marketcap/",
         "error": "ValueError"
       }
@@ -2305,7 +2304,7 @@
           "publishedAt": "2026-09-25T07:00:00Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2375,7 +2374,7 @@
           "publishedAt": "2026-09-24T07:00:00Z",
           "publisher": "みんかぶ",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2392,12 +2391,11 @@
       "ir": [],
       "sources": {
         "news": {
-          "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-17T02:04:43Z",
+          "state": "ok",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%B1%B1%E4%B8%80%E9%9B%BB%E6%A9%9F%22+OR+%22Yamaichi+Electronics%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja",
-          "error": "HTTP 429"
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%B1%B1%E4%B8%80%E9%9B%BB%E6%A9%9F%22+OR+%22Yamaichi+Electronics%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "unconfigured"
@@ -2405,7 +2403,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/yamaichi-electronics/marketcap/",
         "error": "HTTP 404"
       }
@@ -2419,7 +2417,7 @@
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "Tokyo Brief",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2446,12 +2444,11 @@
       "ir": [],
       "sources": {
         "news": {
-          "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-17T02:04:43Z",
+          "state": "ok",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22JSR%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja",
-          "error": "HTTP 429"
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22JSR%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "unconfigured"
@@ -2470,7 +2467,7 @@
           "publishedAt": "2026-12-14T09:02:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2480,7 +2477,7 @@
           "publishedAt": "2026-12-14T09:00:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2500,7 +2497,7 @@
           "publishedAt": "2026-12-13T20:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2510,7 +2507,7 @@
           "publishedAt": "2026-12-10T20:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2530,7 +2527,7 @@
           "publishedAt": "2026-12-01T08:00:00Z",
           "publisher": "中国新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2540,7 +2537,7 @@
           "publishedAt": "2026-11-30T08:00:00Z",
           "publisher": "47NEWS",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2550,7 +2547,7 @@
           "publishedAt": "2026-11-17T08:00:00Z",
           "publisher": "国立大学法人 岡山大学",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2560,7 +2557,7 @@
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "中国新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2592,7 +2589,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -2602,7 +2599,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -2612,7 +2609,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -2622,7 +2619,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -2659,22 +2656,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 13,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%22+OR+%22DISCO+Corporation%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 4,
           "sourceUrl": "https://www.disco.co.jp/jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/disco/marketcap/",
         "error": "HTTP 404"
       }
@@ -2718,7 +2715,7 @@
           "publishedAt": "2026-11-25T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2728,7 +2725,7 @@
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2748,7 +2745,7 @@
           "publishedAt": "2026-10-24T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2788,7 +2785,7 @@
           "publishedAt": "2026-10-20T07:00:00Z",
           "publisher": "www.ctiweb.co.jp",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2798,19 +2795,18 @@
           "publishedAt": "2026-10-20T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
       "ir": [],
       "sources": {
         "news": {
-          "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-17T02:04:43Z",
+          "state": "ok",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 12,
-          "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%9D%B1%E4%BA%AC%E5%BF%9C%E5%8C%96%E5%B7%A5%E6%A5%AD%22+OR+%22Tokyo+Ohka+Kogyo%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja",
-          "error": "HTTP 429"
+          "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%9D%B1%E4%BA%AC%E5%BF%9C%E5%8C%96%E5%B7%A5%E6%A5%AD%22+OR+%22Tokyo+Ohka+Kogyo%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "unconfigured"
@@ -2818,7 +2814,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/tokyo-ohka-kogyo/marketcap/",
         "error": "ValueError"
       }
@@ -2832,7 +2828,7 @@
           "publishedAt": "2026-12-17T19:05:00Z",
           "publisher": "ダイヤモンド・オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2842,7 +2838,7 @@
           "publishedAt": "2026-12-14T06:12:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2852,7 +2848,7 @@
           "publishedAt": "2026-12-13T22:24:29Z",
           "publisher": "Traders Union",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2862,7 +2858,7 @@
           "publishedAt": "2026-12-13T22:15:11Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2892,7 +2888,17 @@
           "publishedAt": "2026-12-11T09:34:43Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "b6cfe2d5c2227982b28f",
+          "title": "富士フイルムの半導体材料、メモリー市場つかむ AI需要「簡単には崩れず」 - 日経クロステック",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OT0haTS1GZFphQ2I3WC1xR0EzTjNRaUg1Y0xCenJyZmNNaTU1aC00RkVwbmZOUjdwY09RZ2llREVWTmE4ZDVDdk1raDdqeElSVXBKeTRUUHlxcEdkYzdSRE4yYThtVjlMV1MwYw?oc=5",
+          "publishedAt": "2026-12-10T08:00:00Z",
+          "publisher": "日経クロステック",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2902,17 +2908,17 @@
           "publishedAt": "2026-12-09T23:00:00Z",
           "publisher": "EE Times Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-17T02:04:43Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
-          "id": "b6cfe2d5c2227982b28f",
-          "title": "富士フイルムの半導体材料、メモリー市場つかむ AI需要「簡単には崩れず」 - 日経クロステック",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OT0haTS1GZFphQ2I3WC1xR0EzTjNRaUg1Y0xCenJyZmNNaTU1aC00RkVwbmZOUjdwY09RZ2llREVWTmE4ZDVDdk1raDdqeElSVXBKeTRUUHlxcEdkYzdSRE4yYThtVjlMV1MwYw?oc=5",
-          "publishedAt": "2026-12-09T20:00:00Z",
-          "publisher": "日経クロステック",
+          "id": "88e8e047b479ac62c259",
+          "title": "富士フイルムと図研、先端半導体パッケージ材料の開発で協業開始…SEMICON Japan 2026で紹介 - Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DODNfTzhzaGlfaHcwZUd3eWF1dnpjekVvdER3WkRxYXBiUmUwX3Z4Y2hZakpQZDEzVkctYzJ4UElMWjFieHUwclJfMDc2Y19NV3NNSG5mbDlKc3J6ZFNR?oc=5",
+          "publishedAt": "2026-12-09T08:00:00Z",
+          "publisher": "Infoseek",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2922,7 +2928,7 @@
           "publishedAt": "2026-12-09T02:00:04Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -2932,17 +2938,7 @@
           "publishedAt": "2026-12-09T01:30:04Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "f9774952bb952f207de9",
-          "title": "富士フイルムと図研、先端半導体パッケージ材料の開発で協業開始…SEMICON Japan 2026で紹介 - carview!",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXVPX0tuQzVHODBpZXpfaUJLanZQSXAyWWhtYXFQNVZtaU9yU1pSQzdiU1JKeWhoSWhQMDVEaWNfNkRzQ3RDY1FfVU9hOFBfUHNuWjZrOHZZUFBtZ2VoODQxRFBHR2IwZlR0ZmlGdVNUQXF4TFVoVE92TjVsUkZmZnkzRmxyMDdJYUx6SUtPc2NMMmlRbEVz?oc=5",
-          "publishedAt": "2026-12-09T01:30:04Z",
-          "publisher": "carview!",
-          "kind": "news",
-          "retrievedAt": "2026-12-13T09:28:32Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -2950,9 +2946,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 63,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 64,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%AF%8C%E5%A3%AB%E3%83%95%E3%82%A4%E3%83%AB%E3%83%A0%22+OR+%22Fujifilm%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -2961,7 +2957,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/fujifilm/marketcap/",
         "error": "ValueError"
       }
@@ -2972,8 +2968,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Merck%22+OR+%22Merck+KGaA%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -2983,7 +2979,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/merck-kgaa/marketcap/",
         "error": "ValueError"
       }
@@ -2994,8 +2990,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E9%85%B8%E7%B4%A0%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22Nippon+Sanso%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3005,7 +3001,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/nippon-sanso/marketcap/",
         "error": "ValueError"
       }
@@ -3016,8 +3012,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Air+Liquide%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3027,7 +3023,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/air-liquide/marketcap/",
         "error": "ValueError"
       }
@@ -3041,7 +3037,7 @@
           "publishedAt": "2026-12-10T07:20:00Z",
           "publisher": "LIMO | くらしとお金の経済メディア",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3071,7 +3067,17 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "ライブドアニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "4960ba4cd5a4875190e3",
+          "title": "日本の半導体シリコンウェーハ市場：信越化学工業、SUMCO、300mmウェーハ需要が半導体サプライチェーンに新たなビジネス機会を創出 - ライブドアニュース",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6enZjZExrVVNUVm5lNkdrNk9jM21VQ3d2X1hwRHhQV3Y2VFhJUWgzR0tEczNQVEtVNFoyRlhwaC0xM1F1Z0tqUVphOXhFMWF3YXhKTzFndnVUcU15U3ZMLVN6UQ?oc=5",
+          "publishedAt": "2026-12-04T08:00:00Z",
+          "publisher": "ライブドアニュース",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3111,7 +3117,7 @@
           "publishedAt": "2026-12-04T07:00:00Z",
           "publisher": "ZDNET Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3143,38 +3149,28 @@
           "kind": "news",
           "retrievedAt": "2026-11-14T01:59:54Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "d954fe842346a3263871",
-          "title": "AI・DXの活用で生産性大きく向上 SUMCO 久原工場 半導体の進化支えるシリコンウエハー生産 - 電波新聞デジタル",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ3pVdzMxcHNsT0hjUDZadjhBdnZmaVFzeEJ4dDc0YUNBM0c1ZmdrdTNackdfWVJoZUhxQkhjbHlXZDN5MVQzOUNiODktdHppT2c?oc=5",
-          "publishedAt": "2026-10-19T07:00:00Z",
-          "publisher": "電波新聞デジタル",
-          "kind": "news",
-          "retrievedAt": "2026-12-13T09:28:32Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
       "ir": [],
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 3,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 5,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22SUMCO%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.sumcosi.com/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/sumco/marketcap/",
         "error": "HTTP 404"
       }
@@ -3185,8 +3181,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%B9%E3%83%86%E3%83%A9%E3%82%B1%E3%83%9F%E3%83%95%E3%82%A1%22+OR+%22Stella+Chemifa%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3196,7 +3192,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/stella-chemifa/marketcap/",
         "error": "HTTP 404"
       }
@@ -3207,8 +3203,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22Entegris%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3218,7 +3214,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/entegris/marketcap/",
         "error": "ValueError"
       }
@@ -3249,10 +3245,10 @@
           "id": "2393dcaaac09e038e264",
           "title": "【半導体】住友ベークライト、超短パルスレーザーフルカットに対応した高耐久ダイシングテープを開発 - www.ctiweb.co.jp",
           "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOcWVrR1plZzlSWENUR283OHYtSG9QZzUzQnVfbTRSbVZHX004X3RlRFFIbVJjeTV3Rl8tOElCSXIyMUF0cmtBcU9VSDN1aW1EWjVfTzhEdXJlNnJHZk1TY05RQ3JnNkxpU0xFVjZKNjU0UU14UEpINTRWLWpjRU9kYzEwOC1IY2tyb2xGN0xqbFBwclFubXRCam13ZE5fS0NJV2hKRkM0eU9ScEJGUzZPMlRGMTBZLXo2TkhiV3c3d21tRzZtQWVxb1BRbTZSTlFiSm9UMVVBSlcxRHpmekRkNUVTWWp5cUVXbVFYYzlxV2VLSHh5Mkpwd3lrSVIyTE4xbEJZWXdNNXJOVHdwR2taOEtzM3d1cVlpdkJyNWIzTkcwSG9pbC1yY1hKSXlnQW9nMlVMUkR6OXlhT253LUJ4dmt6djlWa1FsR3d6Y1lPbmJOOHQzMUE?oc=5",
-          "publishedAt": "2026-12-05T06:46:21Z",
+          "publishedAt": "2026-12-05T08:00:00Z",
           "publisher": "www.ctiweb.co.jp",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3262,7 +3258,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3272,7 +3268,7 @@
           "publishedAt": "2026-12-03T02:35:41Z",
           "publisher": "OPTRONICS ONLINE",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3312,7 +3308,7 @@
           "publishedAt": "2026-11-25T08:00:00Z",
           "publisher": "EE Times Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3332,7 +3328,7 @@
           "publishedAt": "2026-11-04T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3342,7 +3338,7 @@
           "publishedAt": "2026-11-04T08:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -3350,9 +3346,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 20,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 21,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%BD%8F%E5%8F%8B%E3%83%99%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%22+OR+%22Sumitomo+Bakelite%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -3361,7 +3357,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/sumitomo-bakelite/marketcap/",
         "error": "HTTP 404"
       }
@@ -3385,7 +3381,7 @@
           "publishedAt": "2026-12-07T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3395,7 +3391,7 @@
           "publishedAt": "2026-12-07T08:00:00Z",
           "publisher": "MONOist",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3405,7 +3401,7 @@
           "publishedAt": "2026-12-06T21:30:00Z",
           "publisher": "MONOist",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3425,7 +3421,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3465,7 +3461,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "ビジネス+IT",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3475,7 +3471,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "中日BIZナビ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3485,7 +3481,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -3493,8 +3489,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 14,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9D%B1%E9%9B%BB%E5%B7%A5%22+OR+%22Nitto+Denko%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3504,7 +3500,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/nitto-denko/marketcap/",
         "error": "ValueError"
       }
@@ -3518,7 +3514,7 @@
           "publishedAt": "2026-10-23T07:00:00Z",
           "publisher": "環境ビジネスオンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3528,7 +3524,7 @@
           "publishedAt": "2026-10-22T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -3536,8 +3532,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E7%94%B0%E4%B8%AD%E8%B2%B4%E9%87%91%E5%B1%9E%22+OR+%22Tanaka+Precious+Metals%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -3558,7 +3554,7 @@
           "publishedAt": "2026-12-14T22:52:00Z",
           "publisher": "Dosya Haber",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3568,7 +3564,7 @@
           "publishedAt": "2026-12-14T22:00:00Z",
           "publisher": "ITmedia",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3578,7 +3574,7 @@
           "publishedAt": "2026-12-14T20:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3598,7 +3594,7 @@
           "publishedAt": "2026-12-11T00:15:03Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3638,7 +3634,7 @@
           "publishedAt": "2026-12-08T08:00:00Z",
           "publisher": "化学工業日報 電子版",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3680,7 +3676,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3690,7 +3686,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3700,7 +3696,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3747,22 +3743,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 35,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 34,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%AC%E3%82%BE%E3%83%8A%E3%83%83%E3%82%AF%22+OR+%22Resonac%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 3,
           "sourceUrl": "https://www.resonac.com/jp/ir"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/resonac/marketcap/",
         "error": "HTTP 404"
       }
@@ -3786,7 +3782,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "ライブドアニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3797,6 +3793,16 @@
           "publisher": "cinemacafe.net",
           "kind": "news",
           "retrievedAt": "2026-12-17T02:04:43Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "4960ba4cd5a4875190e3",
+          "title": "日本の半導体シリコンウェーハ市場：信越化学工業、SUMCO、300mmウェーハ需要が半導体サプライチェーンに新たなビジネス機会を創出 - ライブドアニュース",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6enZjZExrVVNUVm5lNkdrNk9jM21VQ3d2X1hwRHhQV3Y2VFhJUWgzR0tEczNQVEtVNFoyRlhwaC0xM1F1Z0tqUVphOXhFMWF3YXhKTzFndnVUcU15U3ZMLVN6UQ?oc=5",
+          "publishedAt": "2026-12-04T08:00:00Z",
+          "publisher": "ライブドアニュース",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3836,7 +3842,7 @@
           "publishedAt": "2026-12-04T07:00:00Z",
           "publisher": "ZDNET Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3846,7 +3852,7 @@
           "publishedAt": "2026-11-26T08:00:00Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3866,7 +3872,7 @@
           "publishedAt": "2026-10-29T07:00:00Z",
           "publisher": "note",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -3876,17 +3882,7 @@
           "publishedAt": "2026-10-27T07:00:00Z",
           "publisher": "日本投資機構株式会社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "5c5d578883061783772e",
-          "title": "キヤノン、信越化学工業も…「下落が怖い」人向け\"高配当\"半導体・AI株7銘柄の実名 - 現代ビジネス",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wMFVHbTE4ZVctZUI0ZU9QQkNBbXhPTW4zQkpXOERvalhkTHpNR2dNSFQ2Tjc1WHVFbU9kQVkwMm0xRExqV1JoRTUyYWhQNUU?oc=5",
-          "publishedAt": "2026-10-13T07:00:00Z",
-          "publisher": "現代ビジネス",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -3898,7 +3894,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3908,7 +3904,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3918,7 +3914,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3928,7 +3924,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3938,7 +3934,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3948,7 +3944,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -3958,7 +3954,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -4045,15 +4041,15 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 7,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 8,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%BF%A1%E8%B6%8A%E5%8C%96%E5%AD%A6%E5%B7%A5%E6%A5%AD%22+OR+%22Shin-Etsu+Chemical%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "partial",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 7,
           "sourceUrl": "https://www.shinetsu.co.jp/jp/ir/",
           "error": "ValueError"
@@ -4061,7 +4057,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/shin-etsu-chemical/marketcap/",
         "error": "ValueError"
       }
@@ -4075,7 +4071,7 @@
           "publishedAt": "2026-12-10T02:14:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4095,7 +4091,7 @@
           "publishedAt": "2026-10-01T07:00:00Z",
           "publisher": "日刊工業新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4103,8 +4099,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%8B%E3%82%A2%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%22+OR+%22SINFONIA+TECHNOLOGY%22+OR+%22%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%8B%E3%82%A2%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4114,7 +4110,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/sinfonia-technology/marketcap/",
         "error": "ValueError"
       }
@@ -4128,7 +4124,7 @@
           "publishedAt": "2026-12-13T20:15:27Z",
           "publisher": "合同会社ロケットボーイズ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4138,7 +4134,7 @@
           "publishedAt": "2026-12-12T11:54:13Z",
           "publisher": "山陽新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4168,7 +4164,7 @@
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4228,7 +4224,7 @@
           "publishedAt": "2026-10-18T07:00:00Z",
           "publisher": "マネーポストWEB",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4238,7 +4234,7 @@
           "publishedAt": "2026-10-09T07:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4246,8 +4242,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 9,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%AD%E3%83%BC%E3%83%84%E3%82%A7%22+OR+%22RORZE%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4257,7 +4253,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/rorze/marketcap/",
         "error": "HTTP 404"
       }
@@ -4271,7 +4267,7 @@
           "publishedAt": "2026-11-18T08:00:00Z",
           "publisher": "株探",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4351,7 +4347,7 @@
           "publishedAt": "2026-10-20T07:00:00Z",
           "publisher": "M&A Online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4361,7 +4357,7 @@
           "publishedAt": "2026-10-20T07:00:00Z",
           "publisher": "Tokyo Brief",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4369,8 +4365,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 3,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%22+OR+%22Ferrotec%22+OR+%22%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4380,7 +4376,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/ferrotec/marketcap/",
         "error": "HTTP 404"
       }
@@ -4414,7 +4410,7 @@
           "publishedAt": "2026-09-26T07:00:00Z",
           "publisher": "中国新聞デジタル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4432,8 +4428,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%BF%E3%83%84%E3%83%A2%22+OR+%22TATSUMO%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4443,7 +4439,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/tatsumo/marketcap/",
         "error": "HTTP 404"
       }
@@ -4457,7 +4453,7 @@
           "publishedAt": "2026-12-11T02:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4467,7 +4463,7 @@
           "publishedAt": "2026-11-27T08:00:00Z",
           "publisher": "オルタナティブ・ブログ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4477,7 +4473,7 @@
           "publishedAt": "2026-11-25T08:00:00Z",
           "publisher": "さっつーのAIエージェント",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4487,7 +4483,7 @@
           "publishedAt": "2026-11-02T08:00:00Z",
           "publisher": "MONOist",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4497,7 +4493,7 @@
           "publishedAt": "2026-10-16T07:00:00Z",
           "publisher": "LOGISTICS TODAY",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4505,8 +4501,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 5,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%9D%91%E7%94%B0%E6%A9%9F%E6%A2%B0%22+OR+%22Murata+Machinery%22+OR+%22MURATEC%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4575,8 +4571,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E9%87%8E%E6%9D%91%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%BB%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%22+OR+%22%E9%87%8E%E6%9D%91%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%22+OR+%22Nomura+Micro+Science%22+OR+%22Nomura+Micro+Science+Co%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4586,7 +4582,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/nomura-micro-science/marketcap/",
         "error": "HTTP 404"
       }
@@ -4600,7 +4596,7 @@
           "publishedAt": "2026-11-25T08:00:00Z",
           "publisher": "オルタナティブ・ブログ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4620,7 +4616,7 @@
           "publishedAt": "2026-11-05T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4628,8 +4624,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%A0%97%E7%94%B0%E5%B7%A5%E6%A5%AD%22+OR+%22Kurita+Water+Industries%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4639,7 +4635,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/kurita-water-industries/marketcap/",
         "error": "ValueError"
       }
@@ -4671,8 +4667,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E9%9B%BB%E5%AD%90%E6%9D%90%E6%96%99%22+OR+%22Japan+Electronic+Materials%22+OR+%22Japan+Electronic+Materials+Corporation%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4682,7 +4678,7 @@
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/japan-electronic-materials/marketcap/",
         "error": "HTTP 404"
       }
@@ -4696,7 +4692,7 @@
           "publishedAt": "2026-12-08T02:39:27Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4706,7 +4702,7 @@
           "publishedAt": "2026-12-07T08:00:00Z",
           "publisher": "Moomoo",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4716,7 +4712,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "QUICK Money World",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4736,7 +4732,7 @@
           "publishedAt": "2026-11-27T08:00:00Z",
           "publisher": "オルタナティブ・ブログ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4746,7 +4742,7 @@
           "publishedAt": "2026-11-25T08:00:00Z",
           "publisher": "さっつーのAIエージェント",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4756,7 +4752,7 @@
           "publishedAt": "2026-11-24T08:00:00Z",
           "publisher": "LOGI-BIZ online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4766,7 +4762,7 @@
           "publishedAt": "2026-11-11T08:00:00Z",
           "publisher": "物流ニュースのLNEWS",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4806,7 +4802,7 @@
           "publishedAt": "2026-10-05T07:00:00Z",
           "publisher": "週刊エコノミスト Online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -4818,7 +4814,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -4828,7 +4824,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -4845,22 +4841,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 9,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%80%E3%82%A4%E3%83%95%E3%82%AF%22+OR+%22Daifuku%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "sourceUrl": "https://www.daifuku.com/jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/daifuku/marketcap/",
         "error": "ValueError"
       }
@@ -4942,8 +4938,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%86%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%89%E3%83%95%E3%82%A9%E3%83%88%E3%83%9E%E3%82%B9%E3%82%AF%22+OR+%22%E3%83%86%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%89%22+OR+%22Tekscend+Photomask%22+OR+%22Toppan+Photomask%22+OR+%22%E3%83%88%E3%83%83%E3%83%91%E3%83%B3%E3%83%95%E3%82%A9%E3%83%88%E3%83%9E%E3%82%B9%E3%82%AF%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -4964,7 +4960,7 @@
           "publishedAt": "2026-09-24T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -4976,28 +4972,38 @@
           "kind": "news",
           "retrievedAt": "2026-12-18T01:16:07Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "914a249b671b681948a5",
+          "title": "芝浦メカトロニクスー続伸 先端半導体パッケージ向けハイブリッド接合前処理装置の販売を開始 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uRDk3NVlVdDBuYVlvZFdseHRKYzJ4U0M3cUhNZEN4VmxFVmxiMVB0T3NSN00yNzJuOE9sN0FrRDlXcncyNUxvMFk4RVVEd1NybHNDNzlRSUNNUS00YmUydDhXR0ZvWjRId1dNbDFFVQ?oc=5",
+          "publishedAt": "2026-09-23T07:00:00Z",
+          "publisher": "TradingView",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
       "ir": [],
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E8%8A%9D%E6%B5%A6%E3%83%A1%E3%82%AB%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9%22+OR+%22Shibaura+Mechatronics%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.shibaura.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/shibaura-mechatronics/marketcap/",
         "error": "ValueError"
       }
@@ -5005,13 +5011,23 @@
     "lasertec": {
       "news": [
         {
+          "id": "8d7b60cb00ffe1b1529b",
+          "title": "アドバンテスト+4.95％高、レーザーテック+2.24％高など「半導体・AI関連株7選」18日の終値・騰落まとめ（12月18日） - LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nVDRVbXM0dkQ0M25PS1BTcmRVbjNMejJXLXJQeENkeTZWNWJUSkYyNHFCTmRnMTNRQ2J0c0xPVG9yTW4ta196RXM0ZnM?oc=5",
+          "publishedAt": "2026-12-18T09:00:00Z",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "452f2218da62546c0115",
           "title": "アドバンテスト▲3.23％安、レーザーテック▲3.18％安など「半導体・AI関連株7選」15日の終値・騰落まとめ（12月15日） - LIMO | くらしとお金の経済メディア",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2b0g3TDJybUJ2RlZBSm11QlJDWnFjbHI1NVZ2VkFQYjFWM3d0Q1k0dlhhTkE1azEzNG1oY0ZFeE1pbzNRMjlvZHdncDg?oc=5",
           "publishedAt": "2026-12-15T08:00:00Z",
           "publisher": "LIMO | くらしとお金の経済メディア",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5021,7 +5037,7 @@
           "publishedAt": "2026-12-15T01:00:48Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5031,7 +5047,7 @@
           "publishedAt": "2026-12-14T09:02:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5041,7 +5057,7 @@
           "publishedAt": "2026-12-14T09:00:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5101,7 +5117,7 @@
           "publishedAt": "2026-11-30T08:00:00Z",
           "publisher": "トウシル",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5111,17 +5127,7 @@
           "publishedAt": "2026-11-27T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "f46c94c42c38a5af5f6a",
-          "title": "キオクシアなど4銘柄が25日の下げを回復、レーザーテック+9.98％高など「半導体・AI関連株7選」27日の終値・騰落まとめ（11月27日） - LIMO | くらしとお金の経済メディア",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjWXRpQWxEeVo5MlRyVmpNWnV6d0YyYUJzRHBHZ0dGQnVvdkMyb0djQmNHWWVaWERoX3F4MExmWHROSlBjdUtpQkdERjQ?oc=5",
-          "publishedAt": "2026-11-27T07:30:00Z",
-          "publisher": "LIMO | くらしとお金の経済メディア",
-          "kind": "news",
-          "retrievedAt": "2026-12-03T21:22:27Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -5129,22 +5135,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 11,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%22+OR+%22Lasertec%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.lasertec.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/lasertec/marketcap/",
         "error": "ValueError"
       }
@@ -5180,7 +5186,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -5197,22 +5203,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22HOYA%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A4%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "sourceUrl": "https://www.hoya.com/investor/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/hoya/marketcap/",
         "error": "ValueError"
       }
@@ -5220,13 +5226,33 @@
     "mitsubishi-chemical": {
       "news": [
         {
+          "id": "27abc3be8b86552ff6fc",
+          "title": "【半導体】三菱ケミカルと日本製鋼所 、6インチGaN基板の開発に成功 - www.ctiweb.co.jp",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNUGNTQWxNblVRNkhXY01CbzJybkNpREFhMjgwakNQU01pc1BYY3J5QXU1Q3BvekFrSU5oSWgyY05DNUhMUFBNem8wS0pya3BjTzRKVzByOXE3MFBEOUJqSGZNZ1FrTVo4ZnA1WG94ZmdXMnRONjhpZC1kSzR1eTEzd1BUZk5FZEN4aTB0YUxIT2wtQ3RTSHJ5TkdzcVlOR3hOQm9qYmxybnRuY2FtckVqOUN3N2UzTGRmMmhiUTdORmxZbFJ0Q0FlRkJGR2o4cXMyMnFSWUl4c2NaMFVhRnhQVEZaa2tBY1N0cm1PQUl0aVJJZzFFbUVWX2JFQ3NYWmJfWjBZMUlCN09hZnVnWnpRUm9uSXczWEZtTzd5LWNLVzI4d2JUSGhVeEE0TjhoNTFSRWx6d0oxYU5ucWVSbUdrTDN4bjFDMThhdFRzNjNoeDU?oc=5",
+          "publishedAt": "2026-12-18T13:07:01Z",
+          "publisher": "www.ctiweb.co.jp",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "256f09e80d250816e0f9",
+          "title": "三菱ケミカルと日本製鋼所、パワー半導体向け6インチGaN基板を開発 低欠陥のまま大口径化 - 電波新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxPMUZBeE80N2tOVFdlMDZwNTNzTW1EYm1PZlJKcGtkc0NfcG14RDZvOUFtQ3RaaGtadmxhMF9vVDVwMW9hakZKREVWUXZqVUFZb19Wcm1ZeEFtazFHaVFVbVNDMUx0NHhld1JvQWwzYWVfN0lPYTIyckdIRm1hVUJpdHU5SUhxczliYlV5d3VXOFVMVTZlQkE2aDhuY1ZIQUlOem1MNDAyeG5vWENkczJfeVRrbHdYalJlM0pjcXBGbEtNRVMwZjFKZ2ZjNEJrYnJRbFZCV1V2ZjlFRmtGMlJNbnZiOTEwUlhKNDBnSW1teGc2QURQMDlJc1BpMUZVQlhhYXdtVEpZeXIwS2FheU5DZXd4S0k2Q0JyUkY5NU9adWtNNWdmNndwWVhOSU9pcVRtS2VmanZMZDB2aEd3cWZGaDFHM0tPRHZBc0RwYUs3Si1JS05seDZhNVJxdFlxM2lIM2VtN1lMdmFqdlZIbkdlVUx3RmNaVEpDTGllbW53MGNXSGEwMDhfbXhRa3RhMjJINmhuUmVxUkI2Q1lIMnRYZHRwR2p4eDJISUxWcVkzWUlUYmIxTFlwQ1hFUjAybnl0T3dxdXRKRkxna2FjaHpNOEpDdS1QMXJMcjl0WjNxQ0xmMlNWNUhRaUduQS1CTjBTMkMzdG9nR2ZaTjJvY2R4VFFUUFNuazI1Xy1QT0Qxb3lobmljd0JMX05idE1MYmV6WUNfQ3VoQkhfbGRVVmlDT1N6bzBDMXJVUENNNFB6cDJjUlBtaXc?oc=5",
+          "publishedAt": "2026-12-18T12:09:50Z",
+          "publisher": "電波新聞デジタル",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "0ec5f0352262d5917a6d",
           "title": "三菱ケミカルと日本製鋼所、パワー半導体向け6インチGaN基板を開発 - Infoseek",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pbU1wNU02WThsQ1M5cXNlX3FVT1dDaE4taFBVWVQxbHhCSjFNOXdTczVuY1l5emliaVdhSXRSSlQ3Ukk4dUtZbi1QWloxZmp6TzVJVlp1TUcwcGNsa05j0gFkQVVfeXFMTVZCUWh1NDFaRWdjbFNWVkVBMC1BWVpLaWFaTzBjRUtFbXVxZWJMUkRSY0Z0RzhtQjJOUm9LaTlsMXJsN083ZUpOUDdyNVl3b1lCOVFreEJVcG9tSUVfdFQ1aVBhbQ?oc=5",
           "publishedAt": "2026-12-17T07:53:02Z",
           "publisher": "Infoseek",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5236,7 +5262,7 @@
           "publishedAt": "2026-12-17T07:53:02Z",
           "publisher": "ライブドアニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5246,7 +5272,17 @@
           "publishedAt": "2026-12-17T07:53:02Z",
           "publisher": "ライブドアニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "db4056ce801bb87c77ef",
+          "title": "三菱ケミカルと日本製鋼所、パワー半導体向け6インチGaN基板を開発 - Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwaXVBY2FKLXlpRG9OelhRdm0teTlLcXdfdVVOU2R6ZXotWGZMbkVhRGNFaVUtQURKZXJuNVkzZ29ZQVB5c3pFbzZQUFJyMHE3MVltSkRzSXpNR0RT?oc=5",
+          "publishedAt": "2026-12-17T07:53:00Z",
+          "publisher": "Infoseek",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5256,7 +5292,17 @@
           "publishedAt": "2026-12-17T07:39:24Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
+          "id": "1fcb1c6998b1b568e740",
+          "title": "三菱ケミカルと日本製鋼所、パワー半導体向け6インチGaN基板を開発 - au Webポータル",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53bFN0aUtuSnlkb3k1RzQ0eHlOU3FFSktPU2RERTc0bUlPVUpZQVh2V2x2YmpydHBJWk56OUw5WWVtbFV1bTdHSnBJZGVWN0tvMGpDVS11cGEzckJtUGtkMUFkTmdVNXVkUVJYaGt3?oc=5",
+          "publishedAt": "2026-12-17T07:33:00Z",
+          "publisher": "au Webポータル",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5286,57 +5332,17 @@
           "publishedAt": "2026-12-17T01:39:37Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
-          "id": "cb2be6483c4bf7077570",
-          "title": "三菱ケミカルG､イスラエル新興に出資 半導体冷却技術 - 日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMMC1YYl9TU3R6ZHFSZktZZktrSjJBRmROM3pyampWRGg3bWs1bkxoVXAyYWdsMHN4cGRLZDZ2WXl4TFlqam9XYVliRlVaWDlSTFFhcTl2WndZQU1UU1FoaHBnOEFjaVoycl9xY0lodVVtd0otZ3Jj?oc=5",
-          "publishedAt": "2026-12-03T08:00:00Z",
-          "publisher": "日本経済新聞",
+          "id": "149740fe6b10faef09c4",
+          "title": "結晶欠陥を最大1000分の1に低減、三菱ケミカルとJSWがパワー半導体向け6インチGaN基板を開発 | TECH+（テックプラス） - マイナビニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRTd4Y2JiQXhjZ3pmb2tTSGlBNGhNRHFXVURPU0phVDVHclJ0Y0NTbDd5MEZhS0EtQkJPckpHRWh0VkFEVGtxQnFkQVRzZzNuakh4dS1ocXkxMVktVXBUY2ZSRkRRNzc1?oc=5",
+          "publishedAt": "2026-12-17T00:41:52Z",
+          "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "364574a07dc4ce88e6ad",
-          "title": "微小なLEDで半導体間を光接続する Avicenaが1億ドル超を調達 三菱ケミカル系・日立系も出資 - アドバンスドテクノロジーX株式会社",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HRko4N1dITG5raGxQR1lkN3JIRy1TdU9sYjBfQ2lxbWczLXVmVFNURWIzNHdmUFJYT3NWWTZIMjczSDZObHltQzQ2RXVSLVFoZWlPUWg0dw?oc=5",
-          "publishedAt": "2026-11-25T08:00:00Z",
-          "publisher": "アドバンスドテクノロジーX株式会社",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "2fa0569572b03ba92474",
-          "title": "三菱ケミカル、福岡県北九州市に先端半導体向け超高純度コロイダルシリカの生産設備を新設 - オートメーション新聞WEB",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rLTdyVnRkRmlWWnV3MUszRTZvN0ZGMlNWZTFDRjBUN1VkTmZUM20yeDk2cFZfQ3ctbnBrMjdJcmxWRnhfSGVlU0tkb0d1eGtKU1JpM3RwUTBXdw?oc=5",
-          "publishedAt": "2026-11-16T08:00:00Z",
-          "publisher": "オートメーション新聞WEB",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "796095c1a391d680f6e2",
-          "title": "【KAITEKI Solution Center】技術を結集し、次世代を支える半導体材料を社会へ - 三菱ケミカルグループ",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tS2dKaEswdFN2LW5fRlRIUVhnRmdXMUJjbDhxYk9iWGc2QUphUGJFc1M4dHhBNXR4S19RQkcwSURKZUZYVFIxLTVXT1FtanlpOHFfdldIOF9qeUhmWnpYRHFuRUxkdml3aUxsazd3WFhfUQ?oc=5",
-          "publishedAt": "2026-11-13T08:00:00Z",
-          "publisher": "三菱ケミカルグループ",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "f9d678ea4bba9364648c",
-          "title": "｢半導体｣追い風…三菱ケミカルG･旭化成･住友化学など化学5社､通期見通し相次ぎ上方修正 - ニュースイッチ by 日刊工業新聞社",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TUVZOLUNCelh3MkVSMXhwWmU2SFdnQUs0OHhtM1lzbl9CRUhsek5iRVY5NlQ5TlZLTEI4dGhMWlNMQQ?oc=5",
-          "publishedAt": "2026-11-13T08:00:00Z",
-          "publisher": "ニュースイッチ by 日刊工業新聞社",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -5344,9 +5350,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 21,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 26,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%B8%89%E8%8F%B1%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%22+OR+%22Mitsubishi+Chemical%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -5366,7 +5372,7 @@
           "publishedAt": "2026-11-24T08:00:00Z",
           "publisher": "化学工業日報 電子版",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5386,7 +5392,7 @@
           "publishedAt": "2026-10-23T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5424,22 +5430,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E9%96%A2%E6%9D%B1%E9%9B%BB%E5%8C%96%E5%B7%A5%E6%A5%AD%22+OR+%22%E9%96%A2%E6%9D%B1%E9%9B%BB%E5%8C%96%22+OR+%22Kanto+Denka%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.kantodenka.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/kanto-denka-kogyo/marketcap/",
         "error": "HTTP 404"
       }
@@ -5453,7 +5459,7 @@
           "publishedAt": "2026-12-10T02:15:02Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5473,7 +5479,7 @@
           "publishedAt": "2026-12-04T08:00:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5483,7 +5489,7 @@
           "publishedAt": "2026-12-01T23:32:56Z",
           "publisher": "https://kabu-ir.com/",
           "kind": "news",
-          "retrievedAt": "2026-12-04T10:56:47Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5523,7 +5529,7 @@
           "publishedAt": "2026-11-30T08:00:00Z",
           "publisher": "MONOist",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5533,7 +5539,7 @@
           "publishedAt": "2026-11-26T08:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5543,7 +5549,7 @@
           "publishedAt": "2026-11-26T08:00:00Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5563,7 +5569,7 @@
           "publishedAt": "2026-11-13T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -5571,22 +5577,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 23,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 24,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%AD%E5%8C%96%E6%88%90%22+OR+%22Asahi+Kasei%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.asahi-kasei.com/jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/asahi-kasei/marketcap/",
         "error": "ValueError"
       }
@@ -5610,7 +5616,7 @@
           "publishedAt": "2026-12-13T20:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5660,7 +5666,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5700,7 +5706,7 @@
           "publishedAt": "2026-11-28T08:00:00Z",
           "publisher": "ログミーFinance",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5718,15 +5724,15 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 28,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22JX%E9%87%91%E5%B1%9E%22+OR+%22JX+Advanced+Metals%22+OR+%22JX+Nippon+Mining+%26+Metals%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.jx-nmm.com/ir/"
         }
@@ -5744,7 +5750,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5764,7 +5770,7 @@
           "publishedAt": "2026-11-20T08:00:00Z",
           "publisher": "ダイヤモンド・オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5774,7 +5780,7 @@
           "publishedAt": "2026-11-02T08:00:00Z",
           "publisher": "https://kabu-ir.com/",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5804,7 +5810,7 @@
           "publishedAt": "2026-09-29T07:00:00Z",
           "publisher": "株探",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5822,22 +5828,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 4,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%89%B6%E6%A1%91%E5%8C%96%E5%AD%A6%E5%B7%A5%E6%A5%AD%22+OR+%22%E6%89%B6%E6%A1%91%E5%8C%96%E5%AD%A6%22+OR+%22Fuso+Chemical%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.fusokk.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/fuso-chemical/marketcap/",
         "error": "ValueError"
       }
@@ -5845,13 +5851,23 @@
     "mitsui-chemicals": {
       "news": [
         {
+          "id": "1ca9548f522c01312aa7",
+          "title": "三井化学が半導体材料JSRを買収、政投銀と共同で1.84兆円-株下落 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ejRlSzFGc2JOenc0enVGVFBHakI3V1lzSU03U05iSF9pRTNVbFpiYjhGNVZrVW8tSmYwNnpTTy1YVGdGbWw4bk1EVmRyYnpXZ0dyRmZYTENobG9nbkVkWXBYTFlpalg2YlZSVG9WZGplMjIxdXJwbjVyRDc?oc=5",
+          "publishedAt": "2026-12-17T23:45:50Z",
+          "publisher": "TBS NEWS DIG",
+          "kind": "news",
+          "retrievedAt": "2026-12-19T01:02:59Z",
+          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
+        },
+        {
           "id": "3125b06427e2a9513fe8",
           "title": "三井化学、CNT製EUVペリクルの開発加速 「フッ素フリー材料」も初展示 - EE Times Japan",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdDBZZzVaelVPYTJlQmNWdlFJWkY5d1pEQmlKbHRhbXZmMGhnQU1hdzJ0aTl3ZXFWUHVZSGJIR25VZWk4VXdKM1c5b2RMTnpCRXlXTXNUZ1AwT2lCNklpOG1sMWJ4b0V3a1AySG1EWQ?oc=5",
           "publishedAt": "2026-12-17T04:30:00Z",
           "publisher": "EE Times Japan",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5861,7 +5877,7 @@
           "publishedAt": "2026-12-17T01:00:43Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5871,7 +5887,7 @@
           "publishedAt": "2026-12-16T09:05:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5881,7 +5897,7 @@
           "publishedAt": "2026-12-16T08:19:38Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5891,7 +5907,7 @@
           "publishedAt": "2026-12-15T20:02:57Z",
           "publisher": "化学工業日報 電子版",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5911,7 +5927,7 @@
           "publishedAt": "2026-12-14T19:55:00Z",
           "publisher": "ダイヤモンド・オンライン",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5921,7 +5937,7 @@
           "publishedAt": "2026-12-11T10:30:00Z",
           "publisher": "マイナビニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -5945,23 +5961,13 @@
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
-          "id": "61851a7aeeb07120dc05",
-          "title": "三井化学、二軸経営を進化 JSR買収で半導体分野を強化 - 電波新聞デジタル",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fNVJEZTV0eXIyVWhGMk8tbGFnTi1iYk10X0dwTElYOTNiQlEzeV9kdk04U2NKN2FidEFva0lKWVk5czU1Q3lkMU1DUW51U2dXWWc?oc=5",
-          "publishedAt": "2026-12-07T10:29:32Z",
-          "publisher": "電波新聞デジタル",
+          "id": "181f6de084538115fe58",
+          "title": "【 半導体材料業界に再編の波 】三井化学が進める「半導体材料プラットフォーム」戦略 (2026年12月11日掲載) - ライブドアニュース",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WNHVQV3Z6ZlQ0eUo0QjBfNE9pcjRvM3lmYTdFY1h1Si01d0w1UmJhSTVudDBHZjI0NXZIMUdsZDN1OFNqZ3BoNVVrYUpPdmFqSW5mOG5XOWh6UEM4RlE?oc=5",
+          "publishedAt": "2026-12-11T10:30:00Z",
+          "publisher": "ライブドアニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-11T11:25:38Z",
-          "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
-        },
-        {
-          "id": "c0fd956b208db6bd9955",
-          "title": "三井化学、Ｒ＆Ｄ重点分野に集中 半導体や医療など - 化学工業日報 電子版",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85dTRidEc0ZEkweFpkazk2UmVnVk9RUHpUTllSU1d5b2pwMHRWSFRaU0poZFRmTE4td25GM2YtOXE1UndGVkhNT1M0SkF4czhqM3N3?oc=5",
-          "publishedAt": "2026-12-07T08:00:00Z",
-          "publisher": "化学工業日報 電子版",
-          "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -5973,7 +5979,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -5983,7 +5989,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6050,22 +6056,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 76,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 75,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%B8%89%E4%BA%95%E5%8C%96%E5%AD%A6%22+OR+%22Mitsui+Chemicals%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "sourceUrl": "https://jp.mitsuichemicals.com/jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/mitsui-chemicals/marketcap/",
         "error": "ValueError"
       }
@@ -6099,7 +6105,7 @@
           "publishedAt": "2026-12-14T21:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6109,7 +6115,7 @@
           "publishedAt": "2026-12-13T21:55:07Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6119,7 +6125,7 @@
           "publishedAt": "2026-12-13T21:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6149,7 +6155,7 @@
           "publishedAt": "2026-12-06T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6189,7 +6195,7 @@
           "publishedAt": "2026-11-20T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -6201,7 +6207,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6211,7 +6217,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6221,7 +6227,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6288,22 +6294,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 17,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 15,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22ADEKA%22+OR+%22%E3%82%A2%E3%83%87%E3%82%AB%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 6,
           "sourceUrl": "https://www.adeka.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/adeka/marketcap/",
         "error": "HTTP 404"
       }
@@ -6322,12 +6328,12 @@
         },
         {
           "id": "64a7d0194eac328cfd86",
-          "title": "平田機工、27年3月期中間は大幅増益 半導体関連がけん引｜NetIB-News - NET-IB NEWS",
+          "title": "平田機工、27年3月期中間は大幅増益 半導体関連がけん引 - NET-IB NEWS",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa29iTW9fLXZ4OXV2TzNkWk1EWjUxeUtSbU1WUGpLdVd2WFAxRzNKNzdCX2FDNzdOOGFHY3BlM2FjdS01eC1LZHdudl8tZnRFdUE?oc=5",
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "NET-IB NEWS",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6337,7 +6343,7 @@
           "publishedAt": "2026-11-16T08:00:00Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6365,21 +6371,21 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%B9%B3%E7%94%B0%E6%A9%9F%E5%B7%A5%22+OR+%22Hirata%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
           "error": "HTTP 404",
           "sourceUrl": "https://www.hirata.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/hirata/marketcap/",
         "error": "HTTP 404"
       }
@@ -6403,7 +6409,7 @@
           "publishedAt": "2026-12-08T02:05:00Z",
           "publisher": "ビジネス+IT",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6423,7 +6429,7 @@
           "publishedAt": "2026-12-01T08:00:00Z",
           "publisher": "PR TIMES",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6453,7 +6459,7 @@
           "publishedAt": "2026-11-20T08:00:00Z",
           "publisher": "ニュースイッチ by 日刊工業新聞社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6463,7 +6469,7 @@
           "publishedAt": "2026-11-20T08:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6493,7 +6499,7 @@
           "publishedAt": "2026-10-30T07:00:00Z",
           "publisher": "化学工業日報 電子版",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6503,7 +6509,7 @@
           "publishedAt": "2026-10-29T07:00:00Z",
           "publisher": "RAXUS INC.",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -6511,21 +6517,21 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 13,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 12,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%A2%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF%22+OR+%22ULVAC%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "error",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
           "error": "HTTP 404",
           "sourceUrl": "https://www.ulvac.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/ulvac/marketcap/",
         "error": "ValueError"
       }
@@ -6539,7 +6545,7 @@
           "publishedAt": "2026-11-22T08:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6549,7 +6555,7 @@
           "publishedAt": "2026-10-27T07:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6559,7 +6565,7 @@
           "publishedAt": "2026-10-26T07:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6579,7 +6585,7 @@
           "publishedAt": "2026-10-26T07:00:00Z",
           "publisher": "Tokyo Brief",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6599,7 +6605,7 @@
           "publishedAt": "2026-10-25T07:00:00Z",
           "publisher": "Reuters",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -6611,7 +6617,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6621,7 +6627,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6631,7 +6637,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6641,7 +6647,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6651,7 +6657,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6661,7 +6667,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6671,7 +6677,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6681,7 +6687,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6691,7 +6697,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6701,7 +6707,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6711,7 +6717,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6721,7 +6727,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6731,7 +6737,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6741,7 +6747,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6751,22 +6757,22 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         }
       ],
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 5,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%BF%A1%E8%B6%8A%E3%83%9D%E3%83%AA%E3%83%9E%E3%83%BC%22+OR+%22Shin-Etsu+Polymer%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 180,
           "sourceUrl": "https://www.shinpoly.co.jp/ir/"
         }
@@ -6804,7 +6810,7 @@
           "publishedAt": "2026-09-28T07:00:00Z",
           "publisher": "M&A Online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6832,15 +6838,15 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%9F%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB%22+OR+%22Miraial%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "sourceUrl": "https://www.miraial.co.jp/ir/"
         }
@@ -6888,7 +6894,7 @@
           "publishedAt": "2026-11-13T08:00:00Z",
           "publisher": "ログミーFinance",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -6900,7 +6906,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6910,7 +6916,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -6947,15 +6953,15 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 1,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22FUJI%22+OR+%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEFUJI%22+OR+%22%E5%AF%8C%E5%A3%AB%E6%A9%9F%E6%A2%B0%E8%A3%BD%E9%80%A0%22+OR+%22Fuji+Corporation%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "sourceUrl": "https://www.fuji.co.jp/ir/"
         }
@@ -6973,7 +6979,7 @@
           "publishedAt": "2026-12-11T01:54:37Z",
           "publisher": "Yahoo!ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -6983,7 +6989,7 @@
           "publishedAt": "2026-11-18T08:00:00Z",
           "publisher": "みんかぶ",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7003,7 +7009,7 @@
           "publishedAt": "2026-11-06T08:00:00Z",
           "publisher": "- 神戸経済ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7031,8 +7037,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 3,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%88%E3%83%BC%E3%82%AB%E3%83%AD%22+OR+%22Tocalo%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7061,8 +7067,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%22+OR+%22Japan+Material%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7091,8 +7097,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%86%E3%82%AF%E3%83%8E%E3%83%95%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%22+OR+%22Technoflex%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7113,7 +7119,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7133,7 +7139,7 @@
           "publishedAt": "2026-12-03T08:00:00Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7173,7 +7179,7 @@
           "publishedAt": "2026-11-22T08:00:00Z",
           "publisher": "Yahoo!ニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7203,7 +7209,7 @@
           "publishedAt": "2026-10-29T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -7211,8 +7217,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 4,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%22+OR+%22NSK%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7233,7 +7239,7 @@
           "publishedAt": "2026-11-11T08:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7253,7 +7259,7 @@
           "publishedAt": "2026-10-22T07:00:00Z",
           "publisher": "TradingView",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7311,8 +7317,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%AA%E3%82%AC%E3%82%AF%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E3%83%AA%E3%82%AC%E3%82%AF%22+OR+%22Rigaku+Holdings%22+OR+%22Rigaku%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7361,8 +7367,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E6%9C%AC%E7%89%B9%E6%AE%8A%E9%99%B6%E6%A5%AD%22+OR+%22Niterra%22+OR+%22%E3%83%8B%E3%83%86%E3%83%A9%22+OR+%22NGK+Spark+Plug%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7391,8 +7397,8 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 0,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22FIG%22+OR+%22FIG%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%22+OR+%22Future+Innovation+Group%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
@@ -7413,7 +7419,7 @@
           "publishedAt": "2026-11-05T08:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7443,7 +7449,7 @@
           "publishedAt": "2026-10-29T07:00:00Z",
           "publisher": "中日BIZナビ",
           "kind": "news",
-          "retrievedAt": "2026-11-24T05:45:26Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7453,7 +7459,7 @@
           "publishedAt": "2026-10-23T07:00:00Z",
           "publisher": "note",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7473,7 +7479,7 @@
           "publishedAt": "2026-09-28T07:00:00Z",
           "publisher": "レスポンス（Response.jp）",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7491,9 +7497,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 3,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 4,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E5%A4%A7%E5%90%8C%E7%89%B9%E6%AE%8A%E9%8B%BC%22+OR+%22Daido+Steel%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -7513,7 +7519,7 @@
           "publishedAt": "2026-10-28T07:00:00Z",
           "publisher": "BigGo ファイナンス",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7523,7 +7529,7 @@
           "publishedAt": "2026-10-13T07:00:00Z",
           "publisher": "NET-IB NEWS",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7533,7 +7539,7 @@
           "publishedAt": "2026-10-09T07:00:00Z",
           "publisher": "Tokyo Brief",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7543,7 +7549,7 @@
           "publishedAt": "2026-10-09T07:00:00Z",
           "publisher": "南日本新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7563,7 +7569,7 @@
           "publishedAt": "2026-10-09T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7573,7 +7579,7 @@
           "publishedAt": "2026-09-21T07:00:00Z",
           "publisher": "南日本新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7591,9 +7597,9 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
-          "matchedCount": 7,
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
+          "matchedCount": 6,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E3%83%9E%E3%83%AB%E3%83%9E%E3%82%A8%22+OR+%22Marumae%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
@@ -7613,7 +7619,7 @@
           "publishedAt": "2026-12-17T21:36:27Z",
           "publisher": "千葉テレビ放送株式会社",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7623,7 +7629,7 @@
           "publishedAt": "2026-12-17T21:06:01Z",
           "publisher": "ｄメニューニュース",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7633,7 +7639,7 @@
           "publishedAt": "2026-12-17T21:00:00Z",
           "publisher": "M&A Online",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7643,7 +7649,7 @@
           "publishedAt": "2026-11-02T08:00:00Z",
           "publisher": "日刊工業新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         },
         {
@@ -7653,7 +7659,7 @@
           "publishedAt": "2026-10-30T07:00:00Z",
           "publisher": "日本経済新聞",
           "kind": "news",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "企業名と半導体関連語が見出しに一致（自動判定）"
         }
       ],
@@ -7665,7 +7671,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -7675,7 +7681,7 @@
           "publishedAt": null,
           "publisher": "企業公式IR",
           "kind": "ir",
-          "retrievedAt": "2026-12-18T01:16:07Z",
+          "retrievedAt": "2026-12-19T01:02:59Z",
           "relevance": "公式IR資料リンク。適時開示の該当性・公表日は未確認。"
         },
         {
@@ -7712,22 +7718,22 @@
       "sources": {
         "news": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 5,
           "feedUrl": "https://news.google.com/rss/search?q=%28%22%E4%BD%8F%E5%8F%8B%E9%87%8D%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%22+OR+%22Sumitomo+Heavy+Industries%22+OR+%22%E4%BD%8F%E5%8F%8B%E9%87%8D%E6%A9%9F%E6%A2%B0%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%22+OR+%22Sumitomo+Heavy+Industries+Ion+Technology%22%29+%28%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+semiconductor+OR+wafer+OR+EUV+OR+chip%29+when%3A90d&hl=ja&gl=JP&ceid=JP%3Aja"
         },
         "ir": {
           "state": "ok",
-          "lastAttemptAt": "2026-12-18T01:16:07Z",
-          "lastSuccessAt": "2026-12-18T01:16:07Z",
+          "lastAttemptAt": "2026-12-19T01:02:59Z",
+          "lastSuccessAt": "2026-12-19T01:02:59Z",
           "matchedCount": 2,
           "sourceUrl": "https://www.shi.co.jp/ir/"
         }
       },
       "marketCap": {
         "state": "error",
-        "lastAttemptAt": "2026-12-18T01:16:07Z",
+        "lastAttemptAt": "2026-12-19T01:02:59Z",
         "sourceUrl": "https://companiesmarketcap.com/sumitomo-heavy-industries/marketcap/",
         "error": "ValueError"
       }
@@ -7735,11 +7741,11 @@
   },
   "summary": {
     "companiesAttempted": 77,
-    "newsSucceeded": 72,
-    "newsFailed": 5,
-    "irSucceeded": 21,
+    "newsSucceeded": 77,
+    "newsFailed": 0,
+    "irSucceeded": 20,
     "irPartial": 1,
-    "irFailed": 2,
+    "irFailed": 3,
     "marketCapSucceeded": 0,
     "marketCapFailed": 56,
     "marketCapNotListed": 7
